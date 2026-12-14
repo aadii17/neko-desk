@@ -1,4 +1,4 @@
-# Claude-Sailee
+# neko-desk
 
 A new design, starting from two pieces of [Claude-Portfolio-2026](https://github.com/aadii17/Claude-Portfolio-2026): the green drafting mat and the pixel cat. That repo is left as it is; these are copies.
 
