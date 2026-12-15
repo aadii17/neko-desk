@@ -22,15 +22,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .deskmat { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .deskmat svg { position: absolute; inset: 0; display: block; }
 
-/* ---------- Where the new design goes ---------- */
-.stage { position: relative; z-index: 1; min-height: 100dvh; }
-
+/* ---------- The stage: the planner book, centred on the mat (planner/PlannerBook.jsx) ---------- */
+.stage { position: relative; z-index: 1; min-height: 100dvh; display: grid; place-items: center; padding: 50px 16px 62px; overflow-x: clip; }
+@media (max-width: 809.98px) { .stage { padding: 10px 10px 70px; } }
 /* ---------- The pixel cat and its "You like cats?" switch (NekoCat.jsx) ---------- */
-@keyframes desk-in { from { opacity: 0; scale: .8; } }
 .neko { position: fixed; image-rendering: pixelated; cursor: pointer; user-select: none; }
 /* opacity only on the home box: a transform there would pin the fixed cat to it */
 @keyframes neko-in { from { opacity: 0; } }
 .neko-home { animation: neko-in .45s ease-out .3s both; }
+@keyframes desk-in { from { opacity: 0; scale: .8; } }
 .neko-toggle { animation: desk-in .45s cubic-bezier(.34, 1.3, .64, 1) .3s both; }
 .neko-toggle {
   display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 12px; border-radius: 999px;
